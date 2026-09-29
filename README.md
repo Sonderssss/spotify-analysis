@@ -24,11 +24,11 @@ Along the way, I also found and worked through a real data-quality problem in th
 
 Full write-ups with the complete numbers and reasoning behind each finding are in [`docs/`](docs/):
 
-- [`01-data-understanding.md`](docs/01-data-understanding.md) — dataset structure, data quality checks, and what the "skipped" column actually measures
-- [`02-top-artists-tracks.md`](docs/02-top-artists-tracks.md) — top artists and tracks by play count vs. total time
-- [`03-top-artists-tracks-extended.md`](docs/03-top-artists-tracks-extended.md) — top albums, listening diversity over time, favorite artist by year, one-play wonders
-- [`04-skip-behavior.md`](docs/04-skip-behavior.md) — what predicts a skip, and the data-quality gap found in the `skipped` field
-- [`05-completion-rate.md`](docs/05-completion-rate.md) — how much of each song gets listened to, and why it doesn't always agree with the skip data
+- [`01-data-understanding.md`](docs/1.data_understanding.md) — dataset structure, data quality checks, and what the "skipped" column actually measures
+- [`02-top-artists-tracks.md`](docs/2_top_artists.md) — top artists and tracks by play count vs. total time
+- [`03-top-artists-tracks-extended.md`](docs/3_top_artists_tracks_extended.md) — top albums, listening diversity over time, favorite artist by year, one-play wonders
+- [`04-skip-behavior.md`](docs/4_eda_skip_behaviour.md) — what predicts a skip, and the data-quality gap found in the `skipped` field
+- [`05-completion-rate.md`](docs/5_engagement_completion_rate.md) — how much of each song gets listened to, and why it doesn't always agree with the skip data
 
 ## Tech stack
 
